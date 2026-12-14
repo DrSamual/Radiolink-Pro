@@ -1,15 +1,129 @@
 {
   "min_version_code": 1,
-  "latest_version_code": 1,
-  "latest_version_name": "1.0.0",
+  "latest_version_code": 14,
+  "latest_version_name": "2.8.0",
   "force_update": false,
   "block_offline_after_notice": true,
-  "play_store_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.radiolink.gngtec",
-  "title_en": "Update Required",
-  "title_bn": "জরুরি আপডেট প্রয়োজন",
-  "message_en": "A newer version of RadioLink GNGTEC is available. Please update from Google Play to continue.",
-  "message_bn": "রেডিওলিঙ্ক অ্যাপের নতুন ভার্সন এসেছে। ব্যবহার চালিয়ে যেতে গুগল প্লে থেকে আপডেট করুন।",
+  "play_store_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.radiolink.pro",
+  "title_en": "Update Available",
+  "title_bn": "নতুন আপডেট এসেছে! (Update Available)",
+  "message_en": "",
+  "message_bn": "নতুন ফিচার এবং বাগ ফিক্স পেতে এখনই আপডেট করে নিন।",
   "primary_relay_url": "https:\/\/radiolink-c5fe.onrender.com\/",
-  "backup_relay_urls": [],
-  "updated_at_ms": 1796242019214
+  "backup_relay_urls": [
+    "https:\/\/wakitoki-sarver-file-jzqo.onrender.com\/"
+  ],
+  "updated_at_ms": 1797243365648,
+  "apk_download_url": "https:\/\/t.me\/radiolinkbd\/5",
+  "telegram_url": "https:\/\/t.me\/+jkRwUccWSgs0ZTU9",
+  "bkash_number": "",
+  "nagad_number": "",
+  "rocket_number": "",
+  "google_play_enabled": true,
+  "bkash_enabled": true,
+  "nagad_enabled": true,
+  "rocket_enabled": true,
+  "payment_instructions": "",
+  "support_phone": "",
+  "support_email": "abdullahgalib21@gmail.com",
+  "notice_active": false,
+  "notice_dismissible": true,
+  "notice_id": "notice-1",
+  "packages": [
+    {
+      "id": "daily_shift",
+      "title_en": "24H Shift Pass",
+      "title_bn": "২৪ ঘণ্টা শিফট পাস",
+      "duration_days": 1,
+      "price_bdt": 125,
+      "price_usd": "$0.99",
+      "badge_en": "FLEX",
+      "badge_bn": "ফ্লেক্স",
+      "features_en": [
+        "All 8 encrypted channels",
+        "Cloud + Offline Mesh"
+      ],
+      "features_bn": [
+        "সব ৮টি এনক্রিপ্টেড চ্যানেল",
+        "ক্লাউড + অফলাইন মেশ"
+      ],
+      "highlighted": false
+    },
+    {
+      "id": "weekly_ops",
+      "title_en": "7-Day Guard Ops",
+      "title_bn": "৭ দিনের গার্ড অপস",
+      "duration_days": 7,
+      "price_bdt": 79,
+      "price_usd": "$2.49",
+      "badge_en": "SITE",
+      "badge_bn": "সাইট",
+      "features_en": [
+        "Supervisor PIN & Site Lock",
+        "Failover backup relays"
+      ],
+      "features_bn": [
+        "সুপারভাইজার পিন ও সাইট লক",
+        "ফেইলওভার ব্যাকআপ রিলে"
+      ],
+      "highlighted": false
+    },
+    {
+      "id": "monthly_vip",
+      "title_en": "Monthly Pro VIP",
+      "title_bn": "মাসিক প্রো ভিআইপি",
+      "duration_days": 30,
+      "price_bdt": 199,
+      "price_usd": "$4.99",
+      "badge_en": "POPULAR",
+      "badge_bn": "জনপ্রিয়",
+      "features_en": [
+        "Commercial multi-tenant room",
+        "24\/7 SOS & Call Alerts"
+      ],
+      "features_bn": [
+        "কমার্শিয়াল মাল্টি-টেন্যান্ট রুম",
+        "২৪\/৭ SOS ও কল অ্যালার্ট"
+      ],
+      "highlighted": true
+    },
+    {
+      "id": "semi_annual_fleet",
+      "title_en": "6-Month Fleet Pass",
+      "title_bn": "৬ মাস ফ্লিট পাস",
+      "duration_days": 180,
+      "price_bdt": 899,
+      "price_usd": "$24.99",
+      "badge_en": "SAVE 25%",
+      "badge_bn": "২৫% সাশ্রয়",
+      "features_en": [
+        "Multi-unit team dispatch",
+        "Priority Admin support"
+      ],
+      "features_bn": [
+        "মাল্টি-ইউনিট টিম ডিসপ্যাচ",
+        "প্রায়োরিটি অ্যাডমিন সাপোর্ট"
+      ],
+      "highlighted": false
+    },
+    {
+      "id": "yearly_vip",
+      "title_en": "Annual Enterprise",
+      "title_bn": "বার্ষিক এন্টারপ্রাইজ",
+      "duration_days": 365,
+      "price_bdt": 1499,
+      "price_usd": "$39.99",
+      "badge_en": "BEST VALUE",
+      "badge_bn": "সেরা ভ্যালু",
+      "features_en": [
+        "Full-year commercial SLA",
+        "Custom Site Code isolation"
+      ],
+      "features_bn": [
+        "পুরো ১ বছরের কমার্শিয়াল SLA",
+        "কাস্টম সাইট কোড নিরাপত্তা"
+      ],
+      "highlighted": false
+    }
+  ]
 }
