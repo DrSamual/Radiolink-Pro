@@ -10,10 +10,8 @@
   "message_en": "",
   "message_bn": "নতুন ফিচার এবং বাগ ফিক্স পেতে এখনই আপডেট করে নিন।",
   "primary_relay_url": "https:\/\/radiolink-pro.onrender.com\/",
-  "backup_relay_urls": [
-    "https:\/\/wakitoki-sarver-file-jzqo.onrender.com\/"
-  ],
-  "updated_at_ms": 1797245414732,
+  "backup_relay_urls": [],
+  "updated_at_ms": 1797245468311,
   "apk_download_url": "https:\/\/t.me\/radiolinkbd\/5",
   "telegram_url": "https:\/\/t.me\/+jkRwUccWSgs0ZTU9",
   "bkash_number": "01723611533",
